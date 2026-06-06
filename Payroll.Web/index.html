@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payroll Run Module</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>HR Payroll Run Module</h1>
+            <p>Process monthly payroll and view payslips</p>
+        </header>
+
+        <section class="payroll-form">
+            <h2>Run Payroll</h2>
+            <div class="form-group">
+                <label for="month">Month:</label>
+                <select id="month">
+                    <option value="1">January</option>
+                    <option value="2">February</option>
+                    <option value="3">March</option>
+                    <option value="4">April</option>
+                    <option value="5">May</option>
+                    <option value="6" selected>June</option>
+                    <option value="7">July</option>
+                    <option value="8">August</option>
+                    <option value="9">September</option>
+                    <option value="10">October</option>
+                    <option value="11">November</option>
+                    <option value="12">December</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="year">Year:</label>
+                <input type="number" id="year" value="2026" min="2000" max="9999">
+            </div>
+            <button id="runPayrollBtn" onclick="runPayroll()">Run Payroll</button>
+            <div id="loading" class="loading hidden">Processing...</div>
+            <div id="message" class="message hidden"></div>
+        </section>
+
+        <section class="payroll-results">
+            <h2>Payroll Results</h2>
+            <div class="form-group">
+                <label for="viewMonth">View Month:</label>
+                <select id="viewMonth">
+                    <option value="1">January</option>
+                    <option value="2">February</option>
+                    <option value="3">March</option>
+                    <option value="4">April</option>
+                    <option value="5">May</option>
+                    <option value="6" selected>June</option>
+                    <option value="7">July</option>
+                    <option value="8">August</option>
+                    <option value="9">September</option>
+                    <option value="10">October</option>
+                    <option value="11">November</option>
+                    <option value="12">December</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="viewYear">View Year:</label>
+                <input type="number" id="viewYear" value="2026" min="2000" max="9999">
+            </div>
+            <button id="viewPayrollBtn" onclick="viewPayroll()">View Payroll</button>
+
+            <div id="payrollSummary" class="summary hidden"></div>
+            <div id="payrollTableContainer" class="table-container hidden">
+                <table id="payrollTable">
+                    <thead>
+                        <tr>
+                            <th>Employee ID</th>
+                            <th>Name</th>
+                            <th>Basic Salary</th>
+                            <th>Working Days</th>
+                            <th>Days Present</th>
+                            <th>Gross Pay</th>
+                            <th>PF (12%)</th>
+                            <th>Prof. Tax</th>
+                            <th>Net Pay</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="payrollTableBody"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="payslipSection" class="payslip-section hidden">
+            <h2>Employee Payslip</h2>
+            <div id="payslipContent" class="payslip-content"></div>
+            <button onclick="printPayslip()">Print Payslip</button>
+            <button onclick="closePayslip()">Close</button>
+        </section>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

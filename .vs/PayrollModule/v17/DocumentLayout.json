@@ -1,0 +1,334 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\athar\\Downloads\\PayrollModule\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|c:\\users\\athar\\downloads\\payrollmodule\\payroll.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|solutionrelative:payroll.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|Payroll.Tests\\Payroll.Tests.csproj|c:\\users\\athar\\downloads\\payrollmodule\\payroll.tests\\netpaycalculationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|Payroll.Tests\\Payroll.Tests.csproj|solutionrelative:payroll.tests\\netpaycalculationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|c:\\users\\athar\\downloads\\payrollmodule\\payroll.api\\services\\payrollservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|solutionrelative:payroll.api\\services\\payrollservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|c:\\users\\athar\\downloads\\payrollmodule\\payroll.api\\services\\ipayrollservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|solutionrelative:payroll.api\\services\\ipayrollservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|c:\\users\\athar\\downloads\\payrollmodule\\payroll.api\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|solutionrelative:payroll.api\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|c:\\users\\athar\\downloads\\payrollmodule\\payroll.api\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|solutionrelative:payroll.api\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|c:\\users\\athar\\downloads\\payrollmodule\\payroll.api\\repositories\\payrollrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|solutionrelative:payroll.api\\repositories\\payrollrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|c:\\users\\athar\\downloads\\payrollmodule\\payroll.api\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|solutionrelative:payroll.api\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|c:\\users\\athar\\downloads\\payrollmodule\\payroll.api\\repositories\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|solutionrelative:payroll.api\\repositories\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|c:\\users\\athar\\downloads\\payrollmodule\\payroll.api\\models\\payrollrun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|solutionrelative:payroll.api\\models\\payrollrun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|c:\\users\\athar\\downloads\\payrollmodule\\payroll.api\\models\\payslip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|solutionrelative:payroll.api\\models\\payslip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|c:\\users\\athar\\downloads\\payrollmodule\\payroll.api\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|solutionrelative:payroll.api\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|c:\\users\\athar\\downloads\\payrollmodule\\payroll.api\\models\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|solutionrelative:payroll.api\\models\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|c:\\users\\athar\\downloads\\payrollmodule\\payroll.api\\data\\dbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|solutionrelative:payroll.api\\data\\dbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|c:\\users\\athar\\downloads\\payrollmodule\\payroll.api\\controllers\\payrollcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|solutionrelative:payroll.api\\controllers\\payrollcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|c:\\users\\athar\\downloads\\payrollmodule\\payroll.api\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|solutionrelative:payroll.api\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|c:\\users\\athar\\downloads\\payrollmodule\\payroll.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|solutionrelative:payroll.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|c:\\users\\athar\\downloads\\payrollmodule\\payroll.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Payroll.API\\Payroll.API.csproj|solutionrelative:payroll.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Program.cs",
+              "RelativeDocumentMoniker": "Payroll.API\\Program.cs",
+              "ToolTip": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Program.cs",
+              "RelativeToolTip": "Payroll.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T10:07:14.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IPayrollService.cs",
+              "DocumentMoniker": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Services\\IPayrollService.cs",
+              "RelativeDocumentMoniker": "Payroll.API\\Services\\IPayrollService.cs",
+              "ToolTip": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Services\\IPayrollService.cs",
+              "RelativeToolTip": "Payroll.API\\Services\\IPayrollService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA3wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T09:46:23.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Services\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "Payroll.API\\Services\\IEmployeeService.cs",
+              "ToolTip": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Services\\IEmployeeService.cs",
+              "RelativeToolTip": "Payroll.API\\Services\\IEmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T09:46:21.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "Payroll.API\\Services\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "Payroll.API\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T09:46:20.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PayrollRepository.cs",
+              "DocumentMoniker": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Repositories\\PayrollRepository.cs",
+              "RelativeDocumentMoniker": "Payroll.API\\Repositories\\PayrollRepository.cs",
+              "ToolTip": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Repositories\\PayrollRepository.cs",
+              "RelativeToolTip": "Payroll.API\\Repositories\\PayrollRepository.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAwwEwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T09:46:06.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PayrollService.cs",
+              "DocumentMoniker": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Services\\PayrollService.cs",
+              "RelativeDocumentMoniker": "Payroll.API\\Services\\PayrollService.cs",
+              "ToolTip": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Services\\PayrollService.cs",
+              "RelativeToolTip": "Payroll.API\\Services\\PayrollService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T08:59:49.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NetPayCalculationTests.cs",
+              "DocumentMoniker": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.Tests\\NetPayCalculationTests.cs",
+              "RelativeDocumentMoniker": "Payroll.Tests\\NetPayCalculationTests.cs",
+              "ToolTip": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.Tests\\NetPayCalculationTests.cs",
+              "RelativeToolTip": "Payroll.Tests\\NetPayCalculationTests.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T09:35:05.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Repositories\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "Payroll.API\\Repositories\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Repositories\\EmployeeRepository.cs",
+              "RelativeToolTip": "Payroll.API\\Repositories\\EmployeeRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T09:45:52.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Repositories\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "Payroll.API\\Repositories\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Repositories\\IEmployeeRepository.cs",
+              "RelativeToolTip": "Payroll.API\\Repositories\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T09:45:54.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PayrollRun.cs",
+              "DocumentMoniker": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Models\\PayrollRun.cs",
+              "RelativeDocumentMoniker": "Payroll.API\\Models\\PayrollRun.cs",
+              "ToolTip": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Models\\PayrollRun.cs",
+              "RelativeToolTip": "Payroll.API\\Models\\PayrollRun.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T09:45:50.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "Payroll.API\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Models\\Department.cs",
+              "RelativeToolTip": "Payroll.API\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T09:45:45.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Attendance.cs",
+              "DocumentMoniker": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Models\\Attendance.cs",
+              "RelativeDocumentMoniker": "Payroll.API\\Models\\Attendance.cs",
+              "ToolTip": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Models\\Attendance.cs",
+              "RelativeToolTip": "Payroll.API\\Models\\Attendance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T09:45:44.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DbConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Data\\DbConnectionFactory.cs",
+              "RelativeDocumentMoniker": "Payroll.API\\Data\\DbConnectionFactory.cs",
+              "ToolTip": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Data\\DbConnectionFactory.cs",
+              "RelativeToolTip": "Payroll.API\\Data\\DbConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T09:44:43.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "Payroll.API\\Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "Payroll.API\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T09:44:48.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PayrollController.cs",
+              "DocumentMoniker": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Controllers\\PayrollController.cs",
+              "RelativeDocumentMoniker": "Payroll.API\\Controllers\\PayrollController.cs",
+              "ToolTip": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Controllers\\PayrollController.cs",
+              "RelativeToolTip": "Payroll.API\\Controllers\\PayrollController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T09:44:38.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Payslip.cs",
+              "DocumentMoniker": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Models\\Payslip.cs",
+              "RelativeDocumentMoniker": "Payroll.API\\Models\\Payslip.cs",
+              "ToolTip": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\Models\\Payslip.cs",
+              "RelativeToolTip": "Payroll.API\\Models\\Payslip.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T09:02:04.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Payroll.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\appsettings.Development.json",
+              "RelativeToolTip": "Payroll.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-06T09:11:43.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Payroll.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\athar\\Downloads\\PayrollModule\\Payroll.API\\appsettings.json",
+              "RelativeToolTip": "Payroll.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-06T08:56:20.65Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
